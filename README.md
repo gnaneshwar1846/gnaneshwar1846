@@ -1,16 +1,63 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm S. Gnaneshwar</h1>
 
-<!--
-**gnaneshwar1846/gnaneshwar1846** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+  BTech Student | CSM (AI & ML)
+</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  Passionate about Programming, Technology
+  and Software Development.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 👨‍💻 About Me
+
+- 🎓 BTech student specializing in CSM (AI & ML).
+- 💻 Interested in Software Development.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 🌱 Currently improving my programming skills.
+- 🚀 Learning by building practical projects.
+
+### 🛠️ Languages & Technologies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,c,java,html,css,git,github,vscode" />
+</p>
+
+### 📚 Currently Learning
+
+- Python Programming
+- Data Structures
+- Artificial Intelligence & Machine Learning
+- Web Development
+- Git and GitHub
+
+### 🎯 My Goals
+
+- Build real-world projects.
+- Improve problem-solving skills.
+- Contribute to open-source projects.
+- Become a skilled software developer.
+
+---
+
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=gnaneshwar1846&show_icons=true&theme=default" height="160"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gnaneshwar1846&layout=compact&theme=default" height="160"/>
+</p>
+
+---
+
+<p align="center">
+  <b>Thanks for visiting my profile! 😊</b>
+</p>
+
+<p align="center">
+  Learning • Building • Growing 🚀
+</p>
