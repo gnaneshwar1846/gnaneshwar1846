@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm S. Gnaneshwar</h1>
+<h1 align="center">Hi 👋, I'm Gnaneshwar</h1>
 
 <h3 align="center">
   BTech Student | CSM (AI & ML)
